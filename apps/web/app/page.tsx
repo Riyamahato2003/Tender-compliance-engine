@@ -1,7 +1,5 @@
-import TenderMvpPage from "./tender-mvp";
-
-export const maxDuration = 60;
+import PublicReview from "./public-review";
 
 export default function HomePage() {
-  return <TenderMvpPage />;
+  return <PublicReview />;
 }
